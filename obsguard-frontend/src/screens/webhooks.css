@@ -1,0 +1,69 @@
+/* ObsGuard — Configuracion de webhooks */
+
+.wh-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+.input-with-action { display: flex; gap: 9px; align-items: center; }
+.input-with-action .input { flex: 1; min-width: 0; }
+.input-with-action .btn { height: 42px; flex-shrink: 0; }
+
+/* ---------- Flujo CI/CD ---------- */
+.flow {
+  display: flex;
+  align-items: stretch;
+  padding: 22px 20px 24px;
+  gap: 0;
+}
+
+.flow-step-wrap { display: flex; align-items: center; flex: 1; min-width: 0; }
+
+.flow-step {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 18px 16px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.flow-step:hover { border-color: var(--og-mid-blue); box-shadow: var(--sh-md); }
+
+.flow-icon {
+  width: 34px; height: 34px;
+  border-radius: var(--r-sm);
+  display: grid; place-items: center;
+  background: var(--og-ice);
+  color: var(--og-brand-blue);
+  margin-bottom: 11px;
+}
+
+.flow-num {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--n-100);
+  color: var(--text-mute);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.flow-title { font-size: 13px; font-weight: 650; line-height: 1.35; }
+.flow-detail { font-size: 11.5px; color: var(--text-mute); margin-top: 4px; line-height: 1.45; }
+.flow-req { margin-top: 11px; height: 21px; font-size: 10px; }
+
+.flow-arrow {
+  flex-shrink: 0;
+  padding: 0 12px;
+  color: var(--n-300);
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 1180px) {
+  .wh-grid { grid-template-columns: 1fr; }
+  .flow { flex-direction: column; gap: 0; }
+  .flow-step-wrap { flex-direction: column; width: 100%; }
+  .flow-arrow { transform: rotate(90deg); padding: 10px 0; }
+}

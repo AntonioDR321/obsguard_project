@@ -1,0 +1,32 @@
+# ===== Java / Maven =====
+obsguard-backend/target/
+*.class
+*.jar
+*.war
+*.log
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== Node / Vite =====
+obsguard-frontend/node_modules/
+obsguard-frontend/dist/
+obsguard-frontend/.cache/
+
+# ===== IDEs =====
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+
+# ===== Claude Code =====
+.claude/

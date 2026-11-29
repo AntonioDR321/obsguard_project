@@ -1,0 +1,78 @@
+/* ============================================================
+   ObsGuard — Design Tokens
+   Paleta oficial tomada de ObsGuard_PaqueteMarca.pdf (p.3)
+   ============================================================ */
+
+:root {
+  /* ---- Paleta de marca (oficial, no modificar) ---- */
+  --og-navy:        #0A1628;  /* Fondos oscuros, sidebar, headers        */
+  --og-brand-blue:  #1565C0;  /* Botones primarios, titulos, wordmark    */
+  --og-mid-blue:    #1E88E5;  /* Estados hover, acentos secundarios      */
+  --og-cyan:        #29B6F6;  /* Highlights, blip del radar, activos     */
+  --og-ice:         #E3F2FD;  /* Fondo de cards, callouts, hover suave   */
+  --og-white:       #FFFFFF;
+
+  /* ---- Escala neutra derivada del navy ---- */
+  --n-950: #0A1628;
+  --n-900: #12203A;
+  --n-800: #1B2C47;
+  --n-700: #2C3E5C;
+  --n-600: #4A5C78;
+  --n-500: #6B7C96;
+  --n-400: #94A3B8;
+  --n-300: #C3CEDC;
+  --n-200: #DFE7F0;
+  --n-100: #EEF3F9;
+  --n-50:  #F6F9FC;
+
+  /* ---- Colores semanticos (severidad de hallazgos) ----
+     No definidos en el brand guide: derivados para cubrir
+     CRITICAL / WARNING / INFO del catalogo `rules`.        */
+  --sev-critical:    #D32F2F;
+  --sev-critical-bg: #FDECEC;
+  --sev-warning:     #E08600;
+  --sev-warning-bg:  #FFF4E0;
+  --sev-info:        var(--og-brand-blue);
+  --sev-info-bg:     var(--og-ice);
+
+  /* ---- Estados ---- */
+  --ok:       #1B8A5A;
+  --ok-bg:    #E6F5EE;
+  --danger:   #D32F2F;
+  --pending:  #6B7C96;
+  --pending-bg: #EEF3F9;
+
+  /* ---- Superficies ---- */
+  --surface:        #FFFFFF;
+  --surface-sunken: #F4F8FC;
+  --border:         #DFE7F0;
+  --border-strong:  #C3CEDC;
+
+  /* ---- Texto ---- */
+  --text:      #0A1628;
+  --text-soft: #4A5C78;
+  --text-mute: #6B7C96;
+  --text-on-dark:      #FFFFFF;
+  --text-on-dark-soft: #A9BDD6;
+
+  /* ---- Tipografia ---- */
+  --font-sans: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Roboto Mono', 'Consolas', monospace;
+
+  /* ---- Radios ---- */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 20px;
+  --r-full: 999px;
+
+  /* ---- Sombras ---- */
+  --sh-sm: 0 1px 2px rgba(10, 22, 40, 0.06);
+  --sh-md: 0 2px 8px rgba(10, 22, 40, 0.08);
+  --sh-lg: 0 8px 24px rgba(10, 22, 40, 0.10);
+  --sh-xl: 0 16px 48px rgba(10, 22, 40, 0.16);
+
+  /* ---- Layout ---- */
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+}

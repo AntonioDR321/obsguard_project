@@ -1,0 +1,42 @@
+/* ObsGuard — Historial de pagos */
+
+.pay-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+.pay-sum {
+  padding: 17px 19px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-sm);
+}
+.pay-sum.is-accent { background: var(--og-ice); border-color: rgba(21, 101, 192, .22); }
+.pay-sum.is-danger .pay-sum-value { color: var(--sev-critical); }
+
+.pay-sum-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.pay-sum-value {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin-top: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.pay-sum-hint { font-size: 11.5px; color: var(--text-mute); margin-top: 3px; }
+
+.pay-currency {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-mute);
+  margin-left: 5px;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 1180px) {
+  .pay-summary { grid-template-columns: repeat(2, 1fr); }
+}
